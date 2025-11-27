@@ -27,6 +27,8 @@ O projeto foi desenvolvido para praticar consumo de APIs, manipulação do DOM e
 - Retorno rápido e interface intuitiva
 
 ---
+## Deploy
 
+- Vercel : (https://clima-chi-six.vercel.app/)
 
 
