@@ -1,0 +1,44 @@
+<!-- Paramos com o inicio do Java Script .......
+No minuto 35 do vídeo ....... 
+Precisamos implementar alguns ajustes como o fato da foto da bandeira não estar funcionando , ou seja precisamos pensar em uma solução ou apenas desistir de mostrar essa img.
+Támbem tem sobre o fato do meu KeyApi não atualizou então talves eu não tenha acesso a tal API , se mesmo assim passado um dia não mudar nada, procurar uma API mais atual (O vídeo é de 2 anos atrás)
+Mudar toda a estrutura de CSS as paletas de cores com referencia de (Cor principal 254E70) (Cor secundaria 37718E) (Cor do formulário 8EE3EF)
+
+Averiguar támbem  que nenhum icóne que está sendo pedido está aparecendo .... (refazer o código na mão; buscar outra fonte de icon)
+img , vindo de uma API tá travado- 
+-Alguns talvez dificultem pq viram de API(dp)
+-Outros vão apenas ser colocados uma img simples (ms)
+
+* DE RESTO TUDO CERTO *
+
+
+HOJE:
+PASSO 01: Verificar se o meu KeyApi está funcionando <feito>
+PASSO 02: Mudar a Paleta de cores <feito>
+PASSO 03: Corrigir erro das imagens por ordem de chamada <feito>
+Aprendizados: verificar se a pessoa colocou mais alguma biblioteca , pode ser que você não coloque e não funcione . De resto deu certo (SEGUE O PASSO A PASSO)
+
+
+
+OBS : 26/08/2025 15:55
+✓Termnado a 1 parte , adicionar itens funcionais :
+•Ultilizar um combobox
+•Tela de carregamento
+•Mensagem de quando o texto está errado
+
+
+Utilizar um Combobox : 
+Será que é necessário ? de maneira simples é apenas com API
+(Será necessário o uso externo de uma API nova)
+Fazer essa modificação, e primeiramente organizar o HTML e CSS para deixar bonito 😍 ✓
+Adicionar nova API ✓
+Probelmas encontrados: 
+- O combobox abre as opções porém não é possível digitar para encontrar maais fácil
+- O combobox: na lista não está em ordem alfabética o que dificulta ainda mais o fato de não poder digitar
+- O searsh não está funcionando com a tecla "Enter"✓
+- Searsh quando clicada não retorna valor nenhum , motivos mostrados ainda não identificados (aprofundar se o erro é na estrutura do código, e entender o porque não está retornando) -->
+
+Opção de colocara primeiro o Estado e depois a Cidade https://servicodados.ibge.gov.br/api/docs/localidades#api-UFs-estadosGet 
+
+
+
